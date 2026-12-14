@@ -9,6 +9,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "goals-todos-api": "^1.0.0",
+    "pinia": "^4.1.0",
     "vue": "^3.5.46"
   },
   "devDependencies": {
